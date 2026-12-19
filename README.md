@@ -81,3 +81,13 @@ Distribution shift does not necessarily imply predictive failure. Drift threshol
 ## Research status
 
 This project is an experimental framework. Results should not be interpreted as proof of guaranteed reliability under arbitrary distribution shifts.
+
+## Dataset Attribution
+
+This project uses the UCI Bike Sharing Dataset.
+
+- Creator: Hadi Fanaee-T
+- Source: https://doi.org/10.24432/C5W894
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Fanaee-T, H. (2013). Bike Sharing. UCI Machine Learning Repository.
